@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/Kushmeshand/Leetcode-Questions/tree/master/0011-container-with-most-water) |
 | [0055-jump-game](https://github.com/Kushmeshand/Leetcode-Questions/tree/master/0055-jump-game) |
 | [0134-gas-station](https://github.com/Kushmeshand/Leetcode-Questions/tree/master/0134-gas-station) |
+| [0402-remove-k-digits](https://github.com/Kushmeshand/Leetcode-Questions/tree/master/0402-remove-k-digits) |
 | [0435-non-overlapping-intervals](https://github.com/Kushmeshand/Leetcode-Questions/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/Kushmeshand/Leetcode-Questions/tree/master/0455-assign-cookies) |
 | [0621-task-scheduler](https://github.com/Kushmeshand/Leetcode-Questions/tree/master/0621-task-scheduler) |
@@ -189,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Kushmeshand/Leetcode-Questions/tree/master/0242-valid-anagram) |
 | [0301-remove-invalid-parentheses](https://github.com/Kushmeshand/Leetcode-Questions/tree/master/0301-remove-invalid-parentheses) |
 | [0344-reverse-string](https://github.com/Kushmeshand/Leetcode-Questions/tree/master/0344-reverse-string) |
+| [0402-remove-k-digits](https://github.com/Kushmeshand/Leetcode-Questions/tree/master/0402-remove-k-digits) |
 | [0412-fizz-buzz](https://github.com/Kushmeshand/Leetcode-Questions/tree/master/0412-fizz-buzz) |
 | [0451-sort-characters-by-frequency](https://github.com/Kushmeshand/Leetcode-Questions/tree/master/0451-sort-characters-by-frequency) |
 | [0678-valid-parenthesis-string](https://github.com/Kushmeshand/Leetcode-Questions/tree/master/0678-valid-parenthesis-string) |
@@ -367,6 +369,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/Kushmeshand/Leetcode-Questions/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Kushmeshand/Leetcode-Questions/tree/master/0042-trapping-rain-water) |
+| [0402-remove-k-digits](https://github.com/Kushmeshand/Leetcode-Questions/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/Kushmeshand/Leetcode-Questions/tree/master/0496-next-greater-element-i) |
 | [0678-valid-parenthesis-string](https://github.com/Kushmeshand/Leetcode-Questions/tree/master/0678-valid-parenthesis-string) |
 | [0735-asteroid-collision](https://github.com/Kushmeshand/Leetcode-Questions/tree/master/0735-asteroid-collision) |
@@ -432,6 +435,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Kushmeshand/Leetcode-Questions/tree/master/0042-trapping-rain-water) |
+| [0402-remove-k-digits](https://github.com/Kushmeshand/Leetcode-Questions/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/Kushmeshand/Leetcode-Questions/tree/master/0496-next-greater-element-i) |
 | [0907-sum-of-subarray-minimums](https://github.com/Kushmeshand/Leetcode-Questions/tree/master/0907-sum-of-subarray-minimums) |
 ## Sweep Line
