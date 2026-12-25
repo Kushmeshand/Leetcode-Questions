@@ -166,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/Kushmeshand/Leetcode-Questions/tree/master/0013-roman-to-integer) |
+| [0146-lru-cache](https://github.com/Kushmeshand/Leetcode-Questions/tree/master/0146-lru-cache) |
 | [0205-isomorphic-strings](https://github.com/Kushmeshand/Leetcode-Questions/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Kushmeshand/Leetcode-Questions/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/Kushmeshand/Leetcode-Questions/tree/master/0347-top-k-frequent-elements) |
@@ -458,10 +459,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/Kushmeshand/Leetcode-Questions/tree/master/0146-lru-cache) |
 | [0355-design-twitter](https://github.com/Kushmeshand/Leetcode-Questions/tree/master/0355-design-twitter) |
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/Kushmeshand/Leetcode-Questions/tree/master/0146-lru-cache) |
 | [0295-find-median-from-data-stream](https://github.com/Kushmeshand/Leetcode-Questions/tree/master/0295-find-median-from-data-stream) |
 | [0355-design-twitter](https://github.com/Kushmeshand/Leetcode-Questions/tree/master/0355-design-twitter) |
 ## Data Stream
@@ -504,4 +507,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/Kushmeshand/Leetcode-Questions/tree/master/0239-sliding-window-maximum) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/Kushmeshand/Leetcode-Questions/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
